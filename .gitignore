@@ -1,0 +1,20 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs and scan output
+*.log
+nmap-output/
+scans/
+
+# Environment
+.env
+
+# Archives
+*.zip
+*.tar.gz
